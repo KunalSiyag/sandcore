@@ -1,0 +1,8 @@
+{
+  "name": "sandcore",
+  "version": "3.0.0",
+  "description": "Realistic sand art in code: a living 3D sand world (sculptures, sand figures and animals that walk and react, footprints, a rolling sand sea, sand types, wet sand, pebbles and shells), sand art in a bottle, coloured sand painting and mandalas, and light-table sand animation. Engines, examples, a project template, capture and sound tools, and a review loop.",
+  "author": { "name": "Kunal Siyag" },
+  "license": "MIT",
+  "keywords": ["sand art", "three.js", "webgl", "animation", "procedural", "sand animation", "mandala", "sand bottle"]
+}

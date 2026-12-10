@@ -1,0 +1,17 @@
+{
+  "name": "sandcore",
+  "owner": {
+    "name": "Kunal Siyag"
+  },
+  "metadata": {
+    "description": "Sand art in code that reads as real: a living 3D sand world, sand in a bottle, sand painting and light-table animation."
+  },
+  "plugins": [
+    {
+      "name": "sandcore",
+      "source": "./",
+      "description": "Realistic sand art in code: a living 3D sand world, sand in a bottle, sand painting, light-table sand animation.",
+      "version": "3.0.0"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "sandcore",
+  "version": "3.0.0",
+  "description": "Sand art in code that reads as real: a living 3D sand world, sand in a bottle, sand painting and light-table animation. An agent skill, a Claude Code plugin and a project starter.",
+  "keywords": ["sand-art", "animation", "three.js", "webgl", "raymarching", "agent-skill", "claude-code", "claude-code-plugin", "skill", "generative-art"],
+  "homepage": "https://github.com/KunalSiyag/sandcore#readme",
+  "repository": { "type": "git", "url": "git+https://github.com/KunalSiyag/sandcore.git" },
+  "bugs": { "url": "https://github.com/KunalSiyag/sandcore/issues" },
+  "license": "MIT",
+  "author": "Kunal Siyag",
+  "type": "module",
+  "bin": { "sandcore": "cli/sandcore.mjs" },
+  "files": ["cli/", "skills/", "commands/", "agents/", ".claude-plugin/", "README.md", "LICENSE"],
+  "engines": { "node": ">=18" }
+}
