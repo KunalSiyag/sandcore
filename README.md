@@ -41,15 +41,15 @@ and painting. Sands can be mixed. Sand can be wet or dry, with pebbles and shell
 **The skill alone, for any agent that reads skills**:
 
 ```
-npx sandcore skill                     # into ~/.claude/skills/sandcore
-npx sandcore skill --project           # into ./.claude/skills/sandcore
-npx sandcore skill --dir <skills dir>  # anywhere else
+npx github:KunalSiyag/sandcore skill                     # into ~/.claude/skills/sandcore
+npx github:KunalSiyag/sandcore skill --project           # into ./.claude/skills/sandcore
+npx github:KunalSiyag/sandcore skill --dir <skills dir>  # anywhere else
 ```
 
 **A project to work in by hand**:
 
 ```
-npx sandcore init my-film --examples
+npx github:KunalSiyag/sandcore init my-film --examples
 cd my-film && npm install && npm run dev
 ```
 
