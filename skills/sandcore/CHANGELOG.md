@@ -12,8 +12,8 @@
 - New forms: sand art in a bottle (glass, poured layers that fill hollows, heaps, stick spikes);
   sand painting (coloured lines and fills, a mandala and its sweep).
 - The Odyssey example made alive; the still version kept as `odyssey-still`.
-- Packaged as a Claude Code plugin with commands and a reviewer agent, and as an npm package
-  (`npx sandcore init`, `npx sandcore skill`).
+- Packaged as a Claude Code plugin with commands and a reviewer agent, and as a CLI run from
+  GitHub (`npx github:KunalSiyag/sandcore init`, `npx github:KunalSiyag/sandcore skill`).
 - Capture tools find Chrome or Chromium on Linux, macOS and Windows (`CHROME_PATH` to choose).
 - Template on Vite 6.
 

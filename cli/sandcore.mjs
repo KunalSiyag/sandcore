@@ -51,11 +51,13 @@ function help() {
   console.log(`sandcore ${version}: sand art in code that reads as real
 
 Usage
-  npx sandcore init [folder] [--examples] [--force]   start a project (sand world, bottle, painting, light table)
-  npx sandcore skill [--project | --dir <skills dir>] [--force]
+  npx github:KunalSiyag/sandcore init [folder] [--examples] [--force]
+                                                      start a project (sand world, bottle, painting, light table)
+  npx github:KunalSiyag/sandcore skill [--project | --dir <skills dir>] [--force]
                                                       install the skill for your agent
                                                       (default ~/.claude/skills; --project: ./.claude/skills)
-  npx sandcore path                                   print where the skill files are
+  npx github:KunalSiyag/sandcore path
+                                                      print where the skill files are
 
 Claude Code plugin (skill + /sand-new, /sand-still, /sand-film, /sand-review + a reviewer agent):
   /plugin marketplace add KunalSiyag/sandcore
